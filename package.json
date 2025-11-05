@@ -1,0 +1,24 @@
+{
+  "name": "ssl-pinning-validation",
+  "version": "1.0.0",
+  "description": "SSL Certificate Pinning Validation Tool",
+  "main": "ssl-pinning-validation.js",
+  "scripts": {
+    "start": "node ssl-pinning-validation.js",
+    "test": "node ssl-pinning-validation.js google.com:443 dummy_sha256",
+    "test:yammi": "node ssl-pinning-validation.js appyammi.yammi.pt:443 oDrwczBiWuUB6ZwEQdZXWGJV4js2OLcA9cD8HfGrcYg=",
+    "test:yammi:second": "node ssl-pinning-validation.js appyammi.yammi.pt:443 SPMj+0OHIvtdblamdDfHkctI0dPj0/AI/waa1jy+EBI="
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "ssl",
+    "pinning",
+    "certificate",
+    "security",
+    "validation"
+  ],
+  "author": "Customer Yammi Team",
+  "license": "MIT"
+}
